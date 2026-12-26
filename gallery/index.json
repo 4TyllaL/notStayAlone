@@ -1,0 +1,39 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "kind": "mascote",
+      "id": "calcifer-hd",
+      "name": "Calcifer HD",
+      "author": "4TyllaL",
+      "about": "um gatinho laranja brincalhão, agora em alta definição (32×32)",
+      "files": [
+        {
+          "path": "mascots/calcifer-hd/mascot.txt",
+          "sha256": "2232752c6f56f601e06c589da471e31baee6d00b54963a65b9f291db12c3dee0"
+        },
+        {
+          "path": "mascots/calcifer-hd/phrases.txt",
+          "sha256": "fbd891a7f93af2847da734e96f84a21a45d3870ca68e7e5bf9b34434058a7319"
+        }
+      ]
+    },
+    {
+      "kind": "mascote",
+      "id": "pingo",
+      "name": "Pingo",
+      "author": "4TyllaL",
+      "about": "um pinguim friorento e muito educado, que adora peixinho e um bom cafuné",
+      "files": [
+        {
+          "path": "mascots/pingo/mascot.txt",
+          "sha256": "57ea073dbf87a7baa15053a10c243836e430b9deb43237c1bc7211a768344c80"
+        },
+        {
+          "path": "mascots/pingo/phrases.txt",
+          "sha256": "f30780ef1a1bcd7ee4b1daff64abc64d9d76f42c614afdfff865da07be547bb4"
+        }
+      ]
+    }
+  ]
+}
